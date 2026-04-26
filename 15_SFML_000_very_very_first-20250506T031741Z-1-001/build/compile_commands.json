@@ -1,0 +1,44 @@
+[
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/main.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -std=gnu++11 -o CMakeFiles\\main.dir\\main.cpp.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\15_SFML_000_very_very_first\\main.cpp",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/15_SFML_000_very_very_first/main.cpp",
+  "output": "CMakeFiles/main.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/basic_test.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -std=gnu++11 -o CMakeFiles\\basic_test.dir\\_tests\\_test_files\\basic_test.cpp.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\15_SFML_000_very_very_first\\_tests\\_test_files\\basic_test.cpp",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/15_SFML_000_very_very_first/_tests/_test_files/basic_test.cpp",
+  "output": "CMakeFiles/basic_test.dir/_tests/_test_files/basic_test.cpp.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/testB.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -std=gnu++11 -o CMakeFiles\\testB.dir\\_tests\\_test_files\\testB.cpp.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\15_SFML_000_very_very_first\\_tests\\_test_files\\testB.cpp",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/15_SFML_000_very_very_first/_tests/_test_files/testB.cpp",
+  "output": "CMakeFiles/testB.dir/_tests/_test_files/testB.cpp.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-build/googlemock",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-build/googletest",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp  -fprofile-arcs -ftest-coverage -g -Wall -Wshadow -Werror -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c C:\\CS3A\\15_SFML_000_very_very_first-20250506T031741Z-1-001\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]

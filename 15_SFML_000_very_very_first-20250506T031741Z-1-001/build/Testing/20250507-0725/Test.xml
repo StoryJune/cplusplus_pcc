@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20250507-0725-Experimental"
+	Name="(empty)"
+	Generator="ctest-3.31.5"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Windows"
+	Hostname="DreamMachine"
+	OSRelease=" Personal"
+	OSVersion=" (Build 26100)"
+	OSPlatform="AMD64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="15"
+	ModelID="1"
+	ModelName="AMD Ryzen 5 5600X 6-Core Processor             "
+	ProcessorCacheSize="64"
+	NumberOfLogicalCPU="12"
+	NumberOfPhysicalCPU="6"
+	TotalVirtualMemory="34741"
+	TotalPhysicalMemory="32693"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3701"
+	>
+	<Testing>
+		<StartDateTime>May 07 00:25 Pacific Daylight Time</StartDateTime>
+		<StartTestTime>1746602759</StartTestTime>
+		<TestList/>
+		<EndDateTime>May 07 00:25 Pacific Daylight Time</EndDateTime>
+		<EndTestTime>1746602759</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

@@ -1,0 +1,1 @@
+  -L"C:/CS3A/15_SFML_000_very_very_first-20250506T031741Z-1-001/15_SFML_000_very_very_first/SFML_LIBRARY_DIR"  lib/libgtestd.a -lsfml-graphics -lsfml-window -lsfml-system -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
